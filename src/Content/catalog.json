@@ -1,0 +1,36 @@
+{
+  "brand": "The Studio Oat",
+  "products": [
+    {
+      "title": "Oat Zaatar ManOushe Crunch (Jar) \u2013 The Studio Oat",
+      "url": "https://madebynaturelb.com/shop/zaatar-man-oushe-crunch-50g-bag-the-studio-oat/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2026/02/Oat-Zaatar-ManOushe-Crunch-Jar-The-Studio-Oat.jpeg",
+      "price": "7.00",
+      "file": "zaatar-man-oushe-crunch-50g-bag-the-studio-oat.jpeg"
+    },
+    {
+      "title": "Oat PB Reeses Crunch (Jar) \u2013 The Studio Oat",
+      "url": "https://madebynaturelb.com/shop/pb-reeses-crunch-50g-bag-the-studio-oat/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2026/02/Oat-PB-Reeses-Crunch-Jar-The-Studio-Oat.jpeg",
+      "price": "7.00",
+      "file": "pb-reeses-crunch-50g-bag-the-studio-oat.jpeg"
+    },
+    {
+      "title": "Oat Almond Apricot Crunch (Jar) \u2013 The Studio Oat",
+      "url": "https://madebynaturelb.com/shop/almond-apricot-crunch-50g-bag-the-studio-oat/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2026/02/Oat-Almond-Apricot-Crunch-Jar-The-Studio-Oat.jpeg",
+      "price": "7.50",
+      "file": "almond-apricot-crunch-50g-bag-the-studio-oat.jpeg"
+    },
+    {
+      "title": "Oat Granutella Crunch (Jar) \u2013 The Studio Oat",
+      "url": "https://madebynaturelb.com/shop/granutella-crunch-50g-bag-the-studio-oat/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2026/02/Oat-Granutella-Crunch-Jar-The-Studio-Oat.jpeg",
+      "price": "8.50",
+      "file": "granutella-crunch-50g-bag-the-studio-oat.jpeg"
+    }
+  ],
+  "currency": "USD",
+  "checked": "2026-12-16",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=the-studio-oat"
+}
